@@ -1,0 +1,5 @@
+edge-tts
+pyttsx3
+pymupdf
+customtkinter
+Pillow
